@@ -159,7 +159,7 @@ smart-signal-ai/
 
 ### 1. Navigate to the Project Directory
 ```powershell
-cd "C:\Users\Sarvjeet Kumar\.gemini\antigravity\scratch\smart-signal-ai"
+cd "C:\Users\Sarvjeet Kumar\smart-signal-ai"
 ```
 
 ### 2. Install Dependencies (if setting up fresh)
