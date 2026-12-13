@@ -1,0 +1,6 @@
+***Starting server on port 54480 ***
+Loading net-file from 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\intersection.net.xml' ... done (5ms).
+Loading route-files incrementally from 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\.tmp_smart_signal_899a530f.rou.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
+Error: Answered with error to command 0xa4: Vehicle 'f_SN.0' is not known.

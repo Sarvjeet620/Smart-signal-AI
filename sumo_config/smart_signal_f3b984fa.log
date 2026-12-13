@@ -1,0 +1,7 @@
+***Starting server on port 51126 ***
+Loading net-file from 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\intersection.net.xml' ... done (5ms).
+Loading route-files incrementally from 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\.tmp_smart_signal_f3b984fa.rou.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
+Simulation ended at time: 360.00.
+Reason: TraCI requested termination.

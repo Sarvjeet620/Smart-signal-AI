@@ -1,0 +1,15 @@
+<configuration>
+    <input>
+        <net-file value="intersection.net.xml"/>
+        <route-files value=".tmp_smart_signal_2cf5ceba.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1.0"/>
+    </time>
+    <processing>
+        <time-to-teleport value="-1"/>
+        <no-step-log value="true"/>
+    </processing>
+</configuration>

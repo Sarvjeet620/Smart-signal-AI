@@ -1,0 +1,38 @@
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="4.5" minGap="2.5" maxSpeed="13.89" color="0.2,0.7,1.0"/>
+    <vType id="bus" accel="1.2" decel="4.0" sigma="0.5" length="10.0" minGap="3.0" maxSpeed="11.11" color="1.0,0.8,0.0"/>
+
+    <!-- Straight & turning routes -->
+    <route id="N_S" edges="N2J J2S"/>
+    <route id="N_W" edges="N2J J2W"/>
+    <route id="N_E" edges="N2J J2E"/>
+
+    <route id="S_N" edges="S2J J2N"/>
+    <route id="S_E" edges="S2J J2E"/>
+    <route id="S_W" edges="S2J J2W"/>
+
+    <route id="E_W" edges="E2J J2W"/>
+    <route id="E_N" edges="E2J J2N"/>
+    <route id="E_S" edges="E2J J2S"/>
+
+    <route id="W_E" edges="W2J J2E"/>
+    <route id="W_S" edges="W2J J2S"/>
+    <route id="W_N" edges="W2J J2N"/>
+
+    <!-- Default balanced traffic flows (vehicles/hour) -->
+    <flow id="f_NS" type="car" route="N_S" begin="0" end="3600" vehsPerHour="320" departLane="best" departSpeed="max"/>
+    <flow id="f_NW" type="car" route="N_W" begin="0" end="3600" vehsPerHour="90"  departLane="best" departSpeed="max"/>
+    <flow id="f_NE" type="car" route="N_E" begin="0" end="3600" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+
+    <flow id="f_SN" type="car" route="S_N" begin="0" end="3600" vehsPerHour="310" departLane="best" departSpeed="max"/>
+    <flow id="f_SE" type="car" route="S_E" begin="0" end="3600" vehsPerHour="85"  departLane="best" departSpeed="max"/>
+    <flow id="f_SW" type="car" route="S_W" begin="0" end="3600" vehsPerHour="75"  departLane="best" departSpeed="max"/>
+
+    <flow id="f_EW" type="car" route="E_W" begin="0" end="3600" vehsPerHour="260" departLane="best" departSpeed="max"/>
+    <flow id="f_EN" type="car" route="E_N" begin="0" end="3600" vehsPerHour="75"  departLane="best" departSpeed="max"/>
+    <flow id="f_ES" type="car" route="E_S" begin="0" end="3600" vehsPerHour="65"  departLane="best" departSpeed="max"/>
+
+    <flow id="f_WE" type="car" route="W_E" begin="0" end="3600" vehsPerHour="250" departLane="best" departSpeed="max"/>
+    <flow id="f_WS" type="car" route="W_S" begin="0" end="3600" vehsPerHour="80"  departLane="best" departSpeed="max"/>
+    <flow id="f_WN" type="car" route="W_N" begin="0" end="3600" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+</routes>

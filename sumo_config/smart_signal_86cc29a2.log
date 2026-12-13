@@ -1,0 +1,8 @@
+***Starting server on port 53888 ***
+Loading net-file from 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\intersection.net.xml' ...
+Error: invalid document structure
+ In file 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\intersection.net.xml'
+ At line/column 2/1.
+
+Loading of net-file failed.
+Quitting (on error).

@@ -1,0 +1,5 @@
+***Starting server on port 53811 ***
+Loading net-file from 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\intersection.net.xml' ... done (4ms).
+Loading route-files incrementally from 'C:\Users\Sarvjeet Kumar\smart-signal-ai\sumo_config\.tmp_smart_signal_9f0c9207.rou.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
